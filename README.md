@@ -273,3 +273,4 @@ Banking-Financial-Risk-Analytics/
 # Conclusion
 
 This project demonstrates an end-to-end financial analytics workflow using synthetic banking data. The solution combines Python-based data generation, Excel-based data preparation, Power BI dashboard development, and GitHub-based project management to support banking decision-making through data-driven analysis.
+Project repository prepared for final capstone project submission.
