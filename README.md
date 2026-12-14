@@ -269,6 +269,50 @@ Banking-Financial-Risk-Analytics/
 ```
 
 ---
+## Part 2 – AI Financial Report Generator
+
+### Overview
+
+Part 2 extends the Banking Financial Risk Analytics Platform by integrating Generative AI capabilities using Streamlit and Ollama.
+
+The application enables management users to upload the cleaned banking workbook, validate data quality, calculate financial KPIs, generate AI-powered summaries, ask business questions in natural language, and generate downloadable management reports.
+
+### Key Features
+
+- Excel Workbook Upload
+- Automated Workbook Validation
+- Financial KPI Dashboard
+- AI Executive Summary Generation
+- AI Insights & Recommendations
+- Natural Language Q&A
+- Word Report Generation
+- Local AI Processing using Ollama
+
+### Technologies Used
+
+- Python
+- Streamlit
+- Pandas
+- OpenPyXL
+- Ollama
+- Qwen 2.5 3B
+- Python-Docx
+
+### Questions Successfully Tested
+
+1. How many customers are in the portfolio?
+2. What is the total loan amount?
+3. How many overdue accounts exist?
+4. What is the outstanding amount?
+5. What should management focus on?
+
+### Generated Outputs
+
+- Executive Summary
+- Business Insights
+- Recommendations
+- AI Question Answers
+- Banking_Risk_Report.docx
 
 # Conclusion
 
